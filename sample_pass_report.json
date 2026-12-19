@@ -1,0 +1,8 @@
+{
+  "business_date": "2026-01-15",
+  "input_records": 8,
+  "clean_records": 8,
+  "rejected_records": 0,
+  "revenue_cents": 26799,
+  "quality_gate": "PASS"
+}

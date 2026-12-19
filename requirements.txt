@@ -1,0 +1,5 @@
+# Local workflow uses only Python 3.10+ standard library.
+# Cloud DAG: a compatible Airflow 2.10 environment plus Google Cloud clients.
+# Composer supplies Airflow; do not replace the environment's Airflow installation.
+google-cloud-storage>=2.16,<4
+google-cloud-bigquery>=3.25,<4

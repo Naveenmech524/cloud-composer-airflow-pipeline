@@ -1,0 +1,4 @@
+{"errors": ["invalid_quantity"], "record_number": 2, "row": {"customer_id": "C002", "order_date": "2026-01-15", "order_id": "O002", "quantity": "0", "status": "COMPLETED", "unit_price": "30.00"}}
+{"errors": ["order_date_not_in_batch"], "record_number": 3, "row": {"customer_id": "C003", "order_date": "2026-01-16", "order_id": "O003", "quantity": "1", "status": "COMPLETED", "unit_price": "60.00"}}
+{"errors": ["duplicate_order_id"], "record_number": 4, "row": {"customer_id": "C004", "order_date": "2026-01-15", "order_id": "O004", "quantity": "1", "status": "COMPLETED", "unit_price": "20.00"}}
+{"errors": ["duplicate_order_id"], "record_number": 5, "row": {"customer_id": "C005", "order_date": "2026-01-15", "order_id": "O004", "quantity": "2", "status": "COMPLETED", "unit_price": "25.00"}}

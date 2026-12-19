@@ -1,0 +1,8 @@
+{"customer_id": "C001", "order_date": "2026-01-15", "order_id": "O001", "quantity": 2, "revenue_cents": 2050, "status": "COMPLETED", "unit_price_cents": 1025}
+{"customer_id": "C002", "order_date": "2026-01-15", "order_id": "O002", "quantity": 1, "revenue_cents": 3000, "status": "COMPLETED", "unit_price_cents": 3000}
+{"customer_id": "C001", "order_date": "2026-01-15", "order_id": "O003", "quantity": 3, "revenue_cents": 4650, "status": "COMPLETED", "unit_price_cents": 1550}
+{"customer_id": "C003", "order_date": "2026-01-15", "order_id": "O004", "quantity": 1, "revenue_cents": 0, "status": "CANCELLED", "unit_price_cents": 6000}
+{"customer_id": "C004", "order_date": "2026-01-15", "order_id": "O005", "quantity": 2, "revenue_cents": 0, "status": "RETURNED", "unit_price_cents": 2000}
+{"customer_id": "C002", "order_date": "2026-01-15", "order_id": "O006", "quantity": 4, "revenue_cents": 2100, "status": "COMPLETED", "unit_price_cents": 525}
+{"customer_id": "C005", "order_date": "2026-01-15", "order_id": "O007", "quantity": 1, "revenue_cents": 9999, "status": "COMPLETED", "unit_price_cents": 9999}
+{"customer_id": "C004", "order_date": "2026-01-15", "order_id": "O008", "quantity": 2, "revenue_cents": 5000, "status": "COMPLETED", "unit_price_cents": 2500}

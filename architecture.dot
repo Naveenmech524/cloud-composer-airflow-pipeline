@@ -1,0 +1,19 @@
+digraph Daily {
+ graph [bgcolor="#F7F9FC",pad=".32",nodesep=".35",ranksep=".5",rankdir=TB,labelloc=t,label="DAILY RETAIL SALES — CLOUD COMPOSER",fontsize=25,fontname="DejaVu Sans",fontcolor="#17314C",dpi=145];
+ node [shape=box,style="rounded,filled",fillcolor="#FFFFFF",color="#9FB6CB",fontname="DejaVu Sans",fontsize=13,margin=".22,.15",fontcolor="#17314C",penwidth=1.5];
+ edge [color="#5D7897",fontname="DejaVu Sans",fontsize=11,fontcolor="#506579",arrowsize=.8];
+ schedule [label="AIRFLOW SCHEDULER\nDaily 00:00 UTC",fillcolor="#E7F0FF",color="#4B7FC6"];
+ input [label="CLOUD STORAGE\nDaily synthetic orders CSV"];
+ locate [label="1. LOCATE INPUT\nDate + immutable object generation",fillcolor="#E7F0FF",color="#4B7FC6"];
+ validate [label="2. VALIDATE & STAGE\nCheck keys, date, price and quantity\nConvert USD to integer cents",fillcolor="#E7F0FF",color="#4B7FC6"];
+ reject [label="FAILED QUALITY GATE\nQuarantine and audit\nStop downstream tasks",fillcolor="#FFEDE5",color="#C47639"];
+ stage [label="PASSED QUALITY GATE\nGCS clean JSONL + audit",fillcolor="#E7F5EC",color="#419566"];
+ load [label="3. BIGQUERY LOAD\nReplace dedicated daily partition",fillcolor="#E7F5EC",color="#419566"];
+ rec [label="4. RECONCILE\nCompare loaded / expected row counts",fillcolor="#E7F5EC",color="#419566"];
+ schedule -> locate; input -> locate;
+ {rank=same;schedule;input;}
+ locate -> validate;
+ validate -> reject [label="invalid"]; validate -> stage [label="all valid"];
+ {rank=same;reject;stage;}
+ stage -> load -> rec;
+}
